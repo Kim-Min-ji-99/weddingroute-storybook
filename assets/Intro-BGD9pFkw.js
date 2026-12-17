@@ -1,4 +1,4 @@
-import{u as r,j as s,M as d}from"./blocks-DmE15FW1.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CjZPpclK.js";function c(n){const e={blockquote:"blockquote",code:"code",h1:"h1",h2:"h2",li:"li",ol:"ol",p:"p",pre:"pre",strong:"strong",ul:"ul",...r(),...n.components};return s.jsxs(s.Fragment,{children:[s.jsx(d,{title:"소개"}),`
+import{u as r,j as s,M as d}from"./blocks-ydnB98oJ.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CGU5C6mu.js";function c(n){const e={blockquote:"blockquote",code:"code",h1:"h1",h2:"h2",li:"li",ol:"ol",p:"p",pre:"pre",strong:"strong",ul:"ul",...r(),...n.components};return s.jsxs(s.Fragment,{children:[s.jsx(d,{title:"소개"}),`
 `,s.jsx(e.h1,{id:"웨딩루트-디자인-시스템",children:"웨딩루트 디자인 시스템"}),`
 `,s.jsxs(e.p,{children:["시안(",s.jsx(e.code,{children:"web-prototype/"}),")의 ",s.jsxs(e.strong,{children:["실제 CSS와 ",s.jsx(e.code,{children:"core.js"})," · 글래스 아이콘(",s.jsx(e.code,{children:"99z_glass.js"}),")을 그대로 불러와서"]}),` 보여 주는 Storybook이에요.
 복사본이 아니라서, 시안 파일을 고치고 GitHub에 올리면 여기도 같이 바뀌어요.`]}),`
@@ -13,7 +13,7 @@ import{u as r,j as s,M as d}from"./blocks-DmE15FW1.js";import"./preload-helper-P
 `,s.jsxs(e.ul,{children:[`
 `,s.jsxs(e.li,{children:[s.jsx(e.strong,{children:"기초 / 색"})," — ",s.jsx(e.code,{children:":root"})," 색 토큰 · 브랜드 팔레트 · 흰 바탕 대비 (",s.jsx(e.code,{children:"styles/base.css"})," · ",s.jsx(e.code,{children:"core.js"})," BRAND_PAL)"]}),`
 `,s.jsxs(e.li,{children:[s.jsx(e.strong,{children:"기초 / 글자"})," — 화면 제목 · 설명 · 섹션 · 숫자 · 버튼 글자를 실제로 재서 표시 · 모서리 · 그림자 · 여백 (",s.jsx(e.code,{children:"build/font.css"})," · ",s.jsx(e.code,{children:"styles/base.css"}),")"]}),`
-`,s.jsxs(e.li,{children:[s.jsx(e.strong,{children:"기초 / 아이콘 · 그림"})," — 아이콘을 글래스 + 선으로 나란히 · 자리별 모양 · 그림 ",s.jsx(e.code,{children:"art()"})," (",s.jsx(e.code,{children:"core.js"})," · ",s.jsx(e.code,{children:"screens/99z_glass.js"})," · 화면 파일의 ",s.jsx(e.code,{children:"IC.이름="}),")"]}),`
+`,s.jsxs(e.li,{children:[s.jsx(e.strong,{children:"기초 / 아이콘"})," — 아이콘을 글래스 + 선으로 나란히 · 자리별 모양 (",s.jsx(e.code,{children:"core.js"})," · ",s.jsx(e.code,{children:"screens/99z_glass.js"})," · 화면 파일의 ",s.jsx(e.code,{children:"IC.이름="}),")"]}),`
 `,s.jsxs(e.li,{children:[s.jsx(e.strong,{children:"에셋 / Supabase 이미지"})," — 3D 아이콘 · 글래스 아이콘 · 사진 · 일러스트 (",s.jsx(e.code,{children:"drive/"})," → Supabase Storage ",s.jsx(e.code,{children:"assets"}),")"]}),`
 `,s.jsxs(e.li,{children:[s.jsx(e.strong,{children:"컴포넌트"})," — 버튼 · 칩 · 세그먼트 · 섹션 · 카드 · 줄 버튼 · 타일 · 할 일 · 상단 · 보내기 시트 · 토스트 (",s.jsx(e.code,{children:"styles/*.css"})," · ",s.jsx(e.code,{children:"core.js"}),")"]}),`
 `]}),`
