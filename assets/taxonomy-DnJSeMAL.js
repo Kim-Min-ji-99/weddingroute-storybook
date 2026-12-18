@@ -1,0 +1,1 @@
+const n=/^[가-힣A-Za-z]{1,3}$/;function r(t,e){return t.c==="av"?n.test(e.h.replace(/<[^>]+>/g,"").trim()):t.c==="avs"?/class="av[ "][^>]*>[가-힣A-Za-z]{1,3}</.test(e.h):!0}const a=new Set(["Badge"]);["Button","TextButton","Link","Chip","IconButton","Switch","SegmentedControl","OptionCard"].forEach(t=>a.add(t));export{r as k};
