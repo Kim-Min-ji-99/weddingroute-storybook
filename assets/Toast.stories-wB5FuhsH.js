@@ -1,5 +1,0 @@
-import{C as o}from"./curated-Dlmos-JY.js";import"./iframe-C2DT3Om0.js";import"./preload-helper-PPVm8Dsz.js";const s=o.Toast||{},n={title:"Components/Toast",tags:["autodocs"],parameters:{docs:{description:{component:`**토스트** — 잠깐 떴다 사라지는 한 줄 알림이에요.
-
-**쓰는 규칙**
-
-- 두 줄까지 · 해요체`}}}},t=s.Default,c=["Default"];t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:"K.Default",...t.parameters?.docs?.source}}};export{t as Default,c as __namedExportsOrder,n as default};
