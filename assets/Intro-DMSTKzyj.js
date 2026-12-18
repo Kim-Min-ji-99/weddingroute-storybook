@@ -1,4 +1,4 @@
-import{u as o,j as n,M as r}from"./blocks-CxDkHnf5.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CoKPo_e_.js";function s(t){const e={blockquote:"blockquote",code:"code",h1:"h1",h2:"h2",li:"li",p:"p",strong:"strong",ul:"ul",...o(),...t.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Get Started/Intro"}),`
+import{u as o,j as n,M as r}from"./blocks-CSoHC9jr.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CrZ7OyCT.js";function s(t){const e={blockquote:"blockquote",code:"code",h1:"h1",h2:"h2",li:"li",p:"p",strong:"strong",ul:"ul",...o(),...t.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Get Started/Intro"}),`
 `,n.jsx(e.h1,{id:"웨딩루트-디자인-시스템",children:"웨딩루트 디자인 시스템"}),`
 `,n.jsxs(e.p,{children:["결혼 준비 앱 ",n.jsx(e.strong,{children:"웨딩루트"}),"의 디자인 시스템이에요. 시안(",n.jsx(e.code,{children:"web-prototype/"}),")의 실제 CSS · ",n.jsx(e.code,{children:"core.js"})," · 글래스 아이콘을 그대로 불러와서 보여 줘요. 복사본이 아니라서 시안을 고쳐 GitHub에 올리면 여기도 같이 바뀌어요."]}),`
 `,n.jsx(e.h2,{id:"원칙",children:"원칙"}),`
