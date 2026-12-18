@@ -1,4 +1,4 @@
-import{C as m}from"./curated-Dsc9nNhW.js";import{r as n}from"./catalog-BfFhsv9p.js";import"./iframe-UA2m6S8a.js";import"./preload-helper-PPVm8Dsz.js";const d=m.IconButton||{},A={title:"Components/IconButton",tags:["autodocs"],parameters:{docs:{description:{component:`**아이콘 버튼** — 글자 없이 아이콘만 있는 버튼이에요. 상단 알림 · 닫기(×) · 하트처럼 자리가 정해진 곳에만 써요.
+import{C as m}from"./curated-BFEfdqOP.js";import{r as n}from"./catalog-BfFhsv9p.js";import"./iframe-CoKPo_e_.js";import"./preload-helper-PPVm8Dsz.js";const d=m.IconButton||{},A={title:"Components/IconButton",tags:["autodocs"],parameters:{docs:{description:{component:`**아이콘 버튼** — 글자 없이 아이콘만 있는 버튼이에요. 상단 알림 · 닫기(×) · 하트처럼 자리가 정해진 곳에만 써요.
 
 **쓰는 규칙**
 
