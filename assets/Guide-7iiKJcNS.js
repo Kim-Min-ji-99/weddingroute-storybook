@@ -1,4 +1,4 @@
-import{u as o,j as n,M as r}from"./blocks-A25sENI0.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-h2p72QKM.js";function c(s){const e={code:"code",em:"em",h1:"h1",h2:"h2",li:"li",ol:"ol",p:"p",pre:"pre",strong:"strong",ul:"ul",...o(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Get Started/Storybook 가이드"}),`
+import{u as o,j as n,M as r}from"./blocks-DMc9Nk2u.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CSkdKs6j.js";function c(s){const e={code:"code",em:"em",h1:"h1",h2:"h2",li:"li",ol:"ol",p:"p",pre:"pre",strong:"strong",ul:"ul",...o(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(r,{title:"Get Started/Storybook 가이드"}),`
 `,n.jsx(e.h1,{id:"storybook-가이드",children:"Storybook 가이드"}),`
 `,n.jsx(e.h2,{id:"보는-법",children:"보는 법"}),`
 `,n.jsxs(e.ul,{children:[`

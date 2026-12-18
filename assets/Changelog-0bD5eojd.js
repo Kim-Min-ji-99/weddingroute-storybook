@@ -1,5 +1,12 @@
-import{u as r,j as n,M as d}from"./blocks-A25sENI0.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-h2p72QKM.js";function i(s){const e={code:"code",h1:"h1",h2:"h2",li:"li",strong:"strong",ul:"ul",...r(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(d,{title:"Get Started/Changelog"}),`
+import{u as r,j as n,M as d}from"./blocks-DMc9Nk2u.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CSkdKs6j.js";function i(s){const e={code:"code",h1:"h1",h2:"h2",li:"li",strong:"strong",ul:"ul",...r(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(d,{title:"Get Started/Changelog"}),`
 `,n.jsx(e.h1,{id:"changelog",children:"Changelog"}),`
+`,n.jsx(e.h2,{id:"2026-12-18--3차",children:"2026-12-18 · 3차"}),`
+`,n.jsxs(e.ul,{children:[`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"스타일 밖 글자 0개(시안 반영)"})," — 슬라이드 · 청첩장 미리보기는 정해진 폭(500 · 390 · 416px)에서 토큰 글자로 그리고 칸 폭에 맞춰 통째로 줄여요(",n.jsx(e.code,{children:"screens/99zzz_fit.js"})," · zoom) · 문서 미리보기 · 잠금 화면 그림 · 청첩장 표지 · 자리 배치도 글자도 가까운 토큰으로 · 시안 글자 27,276개가 모두 토큰 · Typography 의 예외 표는 지웠어요"]}),`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"Special Cases 를 토큰 값 그대로"})," — 디데이 · 큰 숫자 · 숫자 칸 · 로고 626개의 줄 높이 · 자간까지 토큰으로(예: 홈 D-day 34px / 34px / 900 / -0.5px) · 스플래시 '웨딩루트'는 로고 스타일(17px)"]}),`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"Line 페이지"})," — 그림자 토큰이 '토큰 밖 라인'에 잘못 보이던 것 고침"]}),`
+`,n.jsx(e.li,{children:"명조(Noto Serif KR) 900 · Cormorant Garamond 700 웹 글꼴을 더 불러와요(토큰 굵기)"}),`
+`]}),`
 `,n.jsx(e.h2,{id:"2026-12-18--2차",children:"2026-12-18 · 2차"}),`
 `,n.jsxs(e.ul,{children:[`
 `,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"글자를 토큰 17개로 모두 맞춤(시안 반영)"})," — 13px 800 → 700(라벨 하나로), 15px 700 → 800 · 15px 보통 → 14px, 캡션은 12px · 11px 보통(400) · 10px 700 셋만 남기고 같은 크기는 모두 그 굵기로, 그 밖에 없는 조합(16px 800 · 14px 700 · 44 · 56px 큰 숫자 등)은 가까운 스타일로 · 시안 글자 8,200개 바뀜 · 원래 토큰이던 글자는 그대로 · 넘치거나 잘린 글자 없음 · 스타일에 맞는 글자 98.6%(나머지는 미리보기 그림 안 글자)"]}),`
