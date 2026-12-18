@@ -1,4 +1,4 @@
-import{C as u}from"./curated-DJbiMdAt.js";import{r as a}from"./catalog-BfFhsv9p.js";import"./iframe-BD53F5MT.js";import"./preload-helper-PPVm8Dsz.js";const p=u.BottomSheet||{},l={title:"Components/BottomSheet",tags:["autodocs"],parameters:{docs:{description:{component:`**아래 시트** — 아래에서 올라오는 시트예요(보내기 · 고르기 · 확인).
+import{C as u}from"./curated-C7WYOekP.js";import{r as a}from"./catalog-BfFhsv9p.js";import"./iframe-CieJ6yXl.js";import"./preload-helper-PPVm8Dsz.js";const p=u.BottomSheet||{},l={title:"Components/BottomSheet",tags:["autodocs"],parameters:{docs:{description:{component:`**아래 시트** — 아래에서 올라오는 시트예요(보내기 · 고르기 · 확인).
 
 **쓰는 규칙**
 

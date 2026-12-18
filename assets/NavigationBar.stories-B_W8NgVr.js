@@ -1,4 +1,4 @@
-import{C}from"./curated-DJbiMdAt.js";import{r as n}from"./catalog-BfFhsv9p.js";import"./iframe-BD53F5MT.js";import"./preload-helper-PPVm8Dsz.js";const c=C.NavigationBar||{},B={title:"Components/NavigationBar",tags:["autodocs"],parameters:{docs:{description:{component:`**상단 바** — 화면 맨 위 — 뒤로 · 제목 · 오른쪽 플랜 표시(nav), 탭 화면 머리(top)예요.
+import{C}from"./curated-C7WYOekP.js";import{r as n}from"./catalog-BfFhsv9p.js";import"./iframe-CieJ6yXl.js";import"./preload-helper-PPVm8Dsz.js";const c=C.NavigationBar||{},B={title:"Components/NavigationBar",tags:["autodocs"],parameters:{docs:{description:{component:`**상단 바** — 화면 맨 위 — 뒤로 · 제목 · 오른쪽 플랜 표시(nav), 탭 화면 머리(top)예요.
 
 **쓰는 규칙**
 

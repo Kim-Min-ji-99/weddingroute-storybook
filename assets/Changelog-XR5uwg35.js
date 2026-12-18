@@ -1,6 +1,15 @@
-import{u as r,j as n,M as d}from"./blocks-BFpMZEgd.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-BD53F5MT.js";function i(s){const e={code:"code",h1:"h1",h2:"h2",li:"li",strong:"strong",ul:"ul",...r(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(d,{title:"Get Started/Changelog"}),`
+import{u as r,j as n,M as d}from"./blocks-DUzbYjwl.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CieJ6yXl.js";function i(s){const e={code:"code",h1:"h1",h2:"h2",li:"li",strong:"strong",ul:"ul",...r(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(d,{title:"Get Started/Changelog"}),`
 `,n.jsx(e.h1,{id:"changelog",children:"Changelog"}),`
-`,n.jsx(e.h2,{id:"2026-12-18",children:"2026-12-18"}),`
+`,n.jsx(e.h2,{id:"2026-12-18--2차",children:"2026-12-18 · 2차"}),`
+`,n.jsxs(e.ul,{children:[`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"글자를 토큰 17개로 모두 맞춤(시안 반영)"})," — 13px 800 → 700(라벨 하나로), 15px 700 → 800 · 15px 보통 → 14px, 캡션은 12px · 11px 보통(400) · 10px 700 셋만 남기고 같은 크기는 모두 그 굵기로, 그 밖에 없는 조합(16px 800 · 14px 700 · 44 · 56px 큰 숫자 등)은 가까운 스타일로 · 시안 글자 8,200개 바뀜 · 원래 토큰이던 글자는 그대로 · 넘치거나 잘린 글자 없음 · 스타일에 맞는 글자 98.6%(나머지는 미리보기 그림 안 글자)"]}),`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:'Typography 이름을 "영역-굵기"로'})," — ",n.jsx(e.code,{children:"typo-display-black"})," · ",n.jsx(e.code,{children:"typo-title-black"})," · ",n.jsx(e.code,{children:"typo-heading-extrabold"})," · ",n.jsx(e.code,{children:"typo-subtitle-extrabold"})," · ",n.jsx(e.code,{children:"typo-headline-bold"})," · ",n.jsx(e.code,{children:"typo-subhead-extrabold"})," · ",n.jsx(e.code,{children:"typo-body-regular"})," · ",n.jsx(e.code,{children:"typo-body-extrabold"})," · ",n.jsx(e.code,{children:"typo-body-sm-regular"})," · ",n.jsx(e.code,{children:"typo-label-bold"})," · ",n.jsx(e.code,{children:"typo-caption-regular"})," · ",n.jsx(e.code,{children:"typo-caption-sm-regular"})," · ",n.jsx(e.code,{children:"typo-caption-xs-bold"})," + 숫자 · 로고 4개 · 옛 이름(body2 · label-strong · caption-medium · meta …)은 지웠어요 · 맨 위에 서체(Pretendard · Noto Serif KR · Cormorant Garamond · Caveat · Nanum Pen Script)"]}),`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"그림자 · 라인을 모두 토큰으로(시안 반영)"})," — ",n.jsx(e.code,{children:"--ring-halo"}),"(바깥 4px 연분홍 · 지금 단계 점) 추가 · 토큰이 아닌 그림자 · 라인 59가지를 가까운 토큰으로 · 흰 틈(겹친 아바타 · 아이콘 위 점)은 outline 흰 선, 라디오 점은 배경으로 그려요"]}),`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"Radius & Spacing"})," — 휴대폰 틀 없이 문서 형식 · 모서리 13단계마다 쓰는 자리 · 화면 좌우 여백(20px)과 섹션 · 카드 간격을 393px 화면 그림으로"]}),`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"Icon"})," — 자리별 모양을 사각형(칸 · 아이콘 크기)으로 · 자리마다 예시 아이콘 · 글래스 · 선을 따로 · 글래스 → 선 짝과 선 아이콘 모드 크기"]}),`
+`,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"Image → 3D icon"})," — 탐색 순서(시기 6단계 · 카드 55장)대로 보기 · 전체 보기 · 오늘의 질문 화분 5단계 + 말풍선 · 관리 길잡이 3D · Supabase 폴더(원본 목록은 그대로)"]}),`
+`]}),`
+`,n.jsx(e.h2,{id:"2026-12-18--1차",children:"2026-12-18 · 1차"}),`
 `,n.jsxs(e.ul,{children:[`
 `,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"글자 크기 정리(시안 반영)"})," — 반 픽셀 크기(10.5 · 11.5 · 12.5 · 13.5 · 14.5px)와 스타일에 없는 크기 · 굵기를 가까운 글자 스타일로 · CSS 155개 파일 · 스타일에 맞는 글자 72.6% → 95.9% · 넘치거나 잘린 글자 없음"]}),`
 `,n.jsxs(e.li,{children:[n.jsx(e.strong,{children:"퍼지는 그림자 합치기(시안 반영)"})," — 59가지를 6단계로(",n.jsx(e.code,{children:"--sh-xs"})," · ",n.jsx(e.code,{children:"--sh-sm"})," · ",n.jsx(e.code,{children:"--sh"})," · ",n.jsx(e.code,{children:"--sh-md"})," · ",n.jsx(e.code,{children:"--sh-lg"})," · ",n.jsx(e.code,{children:"--sh-key"}),") · 폰 틀 · 어두운 발표 화면 · 위로 드리우는 그림자는 그대로"]}),`
@@ -23,4 +32,4 @@ import{u as r,j as n,M as d}from"./blocks-BFpMZEgd.js";import"./preload-helper-P
 `,n.jsx(e.li,{children:"아이콘을 글래스 + 선으로 나란히 · 자리별 모양"}),`
 `,n.jsx(e.li,{children:"공개 주소(GitHub Pages · weddingroute-storybook) · main 에 올리면 저절로 다시 빌드"}),`
 `,n.jsx(e.li,{children:"처음 만듦 — 색 · 글자 · 아이콘 · Supabase 이미지 · 기본 컴포넌트"}),`
-`]})]})}function h(s={}){const{wrapper:e}={...r(),...s.components};return e?n.jsx(e,{...s,children:n.jsx(i,{...s})}):i(s)}export{h as default};
+`]})]})}function x(s={}){const{wrapper:e}={...r(),...s.components};return e?n.jsx(e,{...s,children:n.jsx(i,{...s})}):i(s)}export{x as default};
