@@ -1,4 +1,4 @@
-import{u as r,j as n,M as d}from"./blocks-DUzbYjwl.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-CieJ6yXl.js";function i(s){const e={code:"code",h1:"h1",h2:"h2",li:"li",strong:"strong",ul:"ul",...r(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(d,{title:"Get Started/Changelog"}),`
+import{u as r,j as n,M as d}from"./blocks-A25sENI0.js";import"./preload-helper-PPVm8Dsz.js";import"./iframe-h2p72QKM.js";function i(s){const e={code:"code",h1:"h1",h2:"h2",li:"li",strong:"strong",ul:"ul",...r(),...s.components};return n.jsxs(n.Fragment,{children:[n.jsx(d,{title:"Get Started/Changelog"}),`
 `,n.jsx(e.h1,{id:"changelog",children:"Changelog"}),`
 `,n.jsx(e.h2,{id:"2026-12-18--2차",children:"2026-12-18 · 2차"}),`
 `,n.jsxs(e.ul,{children:[`
